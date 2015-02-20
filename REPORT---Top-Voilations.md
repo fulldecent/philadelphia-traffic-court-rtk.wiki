@@ -2,13 +2,6 @@
 
 This report shows the most popular violations, and a count of the number of these violations.
 
-## Methodology
-
-All Philadelphia Traffic Court cases from 2006 to 2013 are used in this analysis. A limitation of this approach is that some violation codes are very similar or they were, perhaps, keyed improperly. For example: 
-
-    1103 - APPL FOR CERT TITLE
-    11031A - APPL FOR CERT TITLE
-
 ## Results
 
 | Count  | Code    | Description          |
@@ -33,3 +26,14 @@ All Philadelphia Traffic Court cases from 2006 to 2013 are used in this analysis
 | 15,988 | 45200   | IMPROPER SUN SCREEN  |
 | 15,534 | 3331C   | DISRGRD DEVICES      |
 | 15,105 | 3714    | CARELESS DRIVING     |
+
+## Methodology
+
+All Philadelphia Traffic Court cases from 2006 to 2013 are used in this analysis. A limitation of this approach is that some violation codes are very similar or they were, perhaps, keyed improperly. For example: 
+
+    1103 - APPL FOR CERT TITLE
+    11031A - APPL FOR CERT TITLE
+
+This data was collected with the following command:
+
+    cut -f 4-5 citations2006.tsv citations2007.tsv citations2008.tsv citations2009.tsv citations2010.tsv citations2011.tsv citations2012.tsv citations2013.tsv | sort | uniq -c | sort
