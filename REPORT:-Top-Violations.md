@@ -1,6 +1,6 @@
 # Top Citations
 
-This report shows the most popular violations, and a count of the number of these violations.
+This report shows the most popular violations, and a count of the number of these violations. Using all data from full years 2006 through 2013.
 
 ## Results
 
